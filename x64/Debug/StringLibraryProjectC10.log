@@ -1,0 +1,18 @@
+﻿  StringLibraryProjectC10.cpp
+C:\Users\user\source\repos\StringLibraryProjectC10\StringLibraryProjectC10\StringLibraryProjectC10.cpp(2,9): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+C:\Users\user\source\repos\StringLibraryProjectC10\StringLibraryProjectC10\clsString.h(112,21): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'StringLibraryProjectC10.cpp')
+  
+C:\Users\user\source\repos\StringLibraryProjectC10\StringLibraryProjectC10\clsString.h(184,24): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'StringLibraryProjectC10.cpp')
+  
+C:\Users\user\source\repos\StringLibraryProjectC10\StringLibraryProjectC10\clsString.h(203,24): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'StringLibraryProjectC10.cpp')
+  
+C:\Users\user\source\repos\StringLibraryProjectC10\StringLibraryProjectC10\clsString.h(222,25): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'StringLibraryProjectC10.cpp')
+  
+C:\Users\user\source\repos\StringLibraryProjectC10\StringLibraryProjectC10\clsString.h(263,16): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'StringLibraryProjectC10.cpp')
+  
+  StringLibraryProjectC10.vcxproj -> C:\Users\user\source\repos\StringLibraryProjectC10\x64\Debug\StringLibraryProjectC10.exe
